@@ -1,0 +1,6 @@
+{
+  "name": "Turismo en Gualeguay",
+  "description": "Guía turística editorial de Gualeguay, Entre Ríos: naturaleza, gastronomía, cultura, eventos, servicios y cartelera de artistas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
